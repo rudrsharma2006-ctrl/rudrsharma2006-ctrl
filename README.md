@@ -64,6 +64,11 @@ STATUS      : [■■■■■■■■■□] Building. Breaking. Shipping.
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF0000)
 ![Postman](https://img.shields.io/badge/Postman-000000?style=for-the-badge&logo=postman&logoColor=FF0000)
 
+### Frontend & Creative Coding (bonus)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FF0000)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FF0000)
+![Canvas](https://img.shields.io/badge/HTML5_Canvas-000000?style=for-the-badge&logo=html5&logoColor=FF0000)
+
 </div>
 
 ### Core Backend Concepts
@@ -154,6 +159,32 @@ STATUS      : [■■■■■■■■■□] Building. Breaking. Shipping.
 ![Status](https://img.shields.io/badge/Status-In_Development-FF0000?style=flat-square&labelColor=000000)
 
 [**🔗 Repo**](https://github.com/YOUR_USERNAME/gyansetu)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%">
+
+### 🔴 BINARY GHOST: Jinwoo vs Beru in Pure 0s and 1s
+
+**Solo Leveling's Shadow Monarch vs the Ant King, drawn entirely out of flickering binary digits.**
+
+- Both fighters are rendered as **live `0` / `1` characters on an HTML Canvas**, so the whole scene is made of binary
+- **Interactive:** your cursor pushes the digits away, and hovering a fighter dims the other side
+- **Playable boss battle:** `ARISE` and `BERU ATTACK` buttons, HP bars, random damage, slash animation, screen shake and a winner screen
+- **System notification feed** with a typing effect, inspired by the Solo Leveling "System" UI
+- Ember particles, scanlines, vignette and a glowing clash effect in the centre
+
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=FF0000)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=FF0000)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=FF0000)
+![Canvas API](https://img.shields.io/badge/Canvas_API-000000?style=flat-square&logo=html5&logoColor=FF0000)
+![Creative Coding](https://img.shields.io/badge/Creative_Coding-FF0000?style=flat-square&labelColor=000000)
+
+[**🔗 Repo**](https://github.com/YOUR_USERNAME/binary-ghost) &nbsp;•&nbsp; [**🎮 Live Demo**](#)
 
 </td>
 </tr>
