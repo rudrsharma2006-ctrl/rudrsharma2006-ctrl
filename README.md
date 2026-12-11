@@ -1,8 +1,8 @@
-<!-- Replace YOUR_NAME, YOUR_USERNAME and the links before pushing -->
+<!-- Replace YOUR_USERNAME and the links before pushing -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF0000&height=230&section=header&text=YOUR_NAME&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Systems%20%E2%80%A2%20APIs%20%E2%80%A2%20Algorithms&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF0000&height=230&section=header&text=Rudr%20Narayan%20Sharma&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20Systems%20%E2%80%A2%20APIs%20%E2%80%A2%20Algorithms&descAlignY=60&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF0000&background=000000&center=true&vCenter=true&width=700&lines=Building+backends+that+don't+break.;Forensic+recovery.+Robot+swarms.+Accessible+learning.;Space-Time+A*+%7C+REST+APIs+%7C+Data+Pipelines.;BTech+%E2%80%A2+IPU+%E2%80%A2+Open+Source+Contributor" alt="Typing SVG" /></a>
@@ -22,7 +22,7 @@
 ```bash
 $ cat about_me.txt
 
-NAME        : YOUR_NAME
+NAME        : Rudr Narayan Sharma
 ROLE        : Backend Engineer
 EDUCATION   : BTech (5th Sem) | GGSIPU, Delhi
 FOCUS       : APIs, algorithms, data recovery, accessible tech
